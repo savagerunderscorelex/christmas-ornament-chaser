@@ -14,5 +14,6 @@ The design is meant to look more like a classic Christmas ornament with a spiky 
 - 1 NE555P timer IC ($0.59)
 - 1 vertical potentiometer ($1.84)
 - 1 CD4017 IC ($1.39)
-- 1 1k ohm resistor ($0.1 )
+- 1 1k ohm resistor ($0.1)
 - 1 470 ohm resistor ($4.56)
+- 5 PCBs ($2.00)
